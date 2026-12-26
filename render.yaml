@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: bubu-player
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    disk:
+      name: bubu-data
+      mountPath: /opt/render/project/src/storage
+      sizeGB: 1
